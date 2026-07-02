@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartHomeIoT.Core", "SmartHomeIoT.Core\SmartHomeIoT.Core.csproj", "{7093ACFF-23C2-4A96-9DD2-D67F15D80EC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartHomeIoT.Infrastructure", "SmartHomeIoT.Infrastructure\SmartHomeIoT.Infrastructure.csproj", "{B4B5FB06-62DA-4BF0-A2C3-7275B95CEC44}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartHomeIoT.API", "SmartHomeIoT.API\SmartHomeIoT.API.csproj", "{88C2B50C-6AC9-4BFA-954B-BD232A630DF2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartHomeIoT.DeviceSimulato", "SmartHomeIoT.DeviceSimulato\SmartHomeIoT.DeviceSimulato.csproj", "{1A4CF998-B987-46C8-A6B1-A80B638C0127}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7093ACFF-23C2-4A96-9DD2-D67F15D80EC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7093ACFF-23C2-4A96-9DD2-D67F15D80EC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7093ACFF-23C2-4A96-9DD2-D67F15D80EC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7093ACFF-23C2-4A96-9DD2-D67F15D80EC4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4B5FB06-62DA-4BF0-A2C3-7275B95CEC44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4B5FB06-62DA-4BF0-A2C3-7275B95CEC44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4B5FB06-62DA-4BF0-A2C3-7275B95CEC44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4B5FB06-62DA-4BF0-A2C3-7275B95CEC44}.Release|Any CPU.Build.0 = Release|Any CPU
+		{88C2B50C-6AC9-4BFA-954B-BD232A630DF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88C2B50C-6AC9-4BFA-954B-BD232A630DF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88C2B50C-6AC9-4BFA-954B-BD232A630DF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88C2B50C-6AC9-4BFA-954B-BD232A630DF2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A4CF998-B987-46C8-A6B1-A80B638C0127}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A4CF998-B987-46C8-A6B1-A80B638C0127}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A4CF998-B987-46C8-A6B1-A80B638C0127}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A4CF998-B987-46C8-A6B1-A80B638C0127}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
